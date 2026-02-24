@@ -2,9 +2,6 @@ require("load_level")
 
 game={}
 scale=0.0520833333
-allNotes={
-    {x=0, hitTime=0, speed=0.07, column=0}, {id=0}
-}
 current_max = 30
 chart_time_start = love.timer.getTime()
 
@@ -16,8 +13,8 @@ function game.load()
     end
     note_image = love.graphics.newImage("img/Note_1.png")
     --next line is used for testing purposes on chart loading, commented out for screen tests. 
-    --load_chart("173612 xi - FREEDOM DiVE","xi - FREEDOM DiVE (razlteh) [4K Another]", 7)
-    load_chart("Testing_script", "Multiple_notes_test", 0)
+    load_chart("173612 xi - FREEDOM DiVE","xi - FREEDOM DiVE (razlteh) [4K Another]", 7)
+    --load_chart("Testing_script", "Multiple_notes_test", 0)
 
     
 end
